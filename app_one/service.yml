@@ -1,0 +1,15 @@
+kind: Service
+apiVersion: v1
+
+metadata:
+  name: first-app-service
+  namespace: web-application-ns 
+
+spec:
+  selector:
+    app: dhiraj-apps
+  ports:
+    - protocol: TCP
+      port: 5000
+      targetPort: 80
+  type: ClusterIP

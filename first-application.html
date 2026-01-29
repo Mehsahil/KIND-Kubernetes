@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Second Application</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1d2671, #c33764);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #f5f7ff;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+      border-radius: 24px;
+      padding: 42px;
+      width: 90%;
+      max-width: 440px;
+      box-shadow: 0 25px 45px rgba(0, 0, 0, 0.35);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      margin-bottom: 16px;
+      letter-spacing: 1.2px;
+    }
+
+    .highlight {
+      font-size: 1.1rem;
+      font-weight: 800;
+      padding: 6px 16px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #00f2fe, #4facfe);
+      color: #0b1d2a;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    }
+
+    p {
+      font-size: 1rem;
+      opacity: 0.95;
+      margin: 18px 0 28px;
+    }
+
+    .button {
+      padding: 12px 34px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #43e97b, #38f9d7);
+      color: #063d2d;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 22px rgba(0,0,0,0.3);
+    }
+
+    .decor span {
+      position: absolute;
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.12);
+      animation: float 8s infinite ease-in-out;
+    }
+
+    .decor span:nth-child(1) { top: 12%; left: 12%; }
+    .decor span:nth-child(2) { bottom: 18%; right: 14%; animation-delay: 2s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-25px); }
+    }
+
+    footer {
+      position: fixed;
+      bottom: 14px;
+      width: 100%;
+      text-align: center;
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <div class="decor">
+    <span></span>
+    <span></span>
+  </div>
+
+  <div class="card">
+    <h1>Welcome 🚀</h1>
+    <p>This is <span class="highlight">SECOND APPLICATION</span>, running on KIND-kubernetes.</p>
+
+    <button class="button" onclick="showRepo()">Explore</button>
+    <p id="repo" style="margin-top:16px;display:none;">Kindly do check Git repo : <strong>Mehsahil</strong></p>
+
+    <br /><br />
+
+    <button class="button" onclick="showUplink()">Show Uplinks</button>
+    <p id="uplink" style="margin-top:16px;display:none;font-weight:600;">Uplinks by : dhirajmeshram</p>
+  </div>
+
+  <footer>📧 work.dhiraj22@gmail.com</footer>
+
+  <script>
+    function showRepo() {
+      document.getElementById('repo').style.display = 'block';
+    }
+
+    function showUplink() {
+      document.getElementById('uplink').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
+

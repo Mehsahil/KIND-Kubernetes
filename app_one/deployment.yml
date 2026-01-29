@@ -1,0 +1,24 @@
+kind: Deployment
+apiVersion: apps/v1
+
+metadata:
+  name: first-app-dep
+  namespace: web-application-ns
+
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: dhiraj-apps
+  template:
+    metadata:
+      name: first-dep-pod
+      namespace: web-application-ns
+      labels:
+        app: dhiraj-apps
+    spec:
+      containers:
+        - image: heyydhiraj/first-application
+          name: first-app-container
+          ports:
+            -   containerPort: 80

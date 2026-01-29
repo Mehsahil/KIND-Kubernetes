@@ -1,0 +1,15 @@
+kind: Service
+apiVersion: v1
+
+metadata:
+  name: second-app-service
+  namespace: web-application-ns
+
+spec:
+  selector:
+    app: sahil-apps
+  ports:
+    - protocol: TCP
+      port: 8000
+      targetPort: 80
+  type: ClusterIP
